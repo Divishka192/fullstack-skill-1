@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "skill-exp-2",
+			"path": "../../../../../../../skill-exp-2"
+		},
+		{
+			"name": "skill-exp-3",
+			"path": "../../../../../.."
+		},
+		{
+			"name": "full_stack_skill_experiments",
+			"path": "../../../../../../../../full_stack_skill_experiments"
+		}
+	],
+	"settings": {}
+}
